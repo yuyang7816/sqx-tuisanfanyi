@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    # JDBC URL 必须加引号，否则 YAML 会把 &xxx 解析成锚点，参数会丢失
+    url: "jdbc:mysql://xxxxxx:xxxx/tsfy?useUnicode=true&characterEncoding=utf-8&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&cachePrepStmts=true&useServerPrepStmts=true&rewriteBatchedStatements=true"
+    username: 用户名
+    password: 密码
+    hikari:
+      minimum-idle: 10
+      maximum-pool-size: 50
+      connection-timeout: 10000
+      data-source-properties:
+        allowPublicKeyRetrieval: true
+        useSSL: false
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: update
+
+logging:
+  level:
+    org.hibernate.SQL: WARN
+    org.hibernate.type.descriptor.sql.BasicBinder: WARN

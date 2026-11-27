@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: "jdbc:mysql://localhost:3306/tsfy?useUnicode=true&characterEncoding=utf-8&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai"
+    username: 用户名
+    password: 密码
+    hikari:
+      data-source-properties:
+        allowPublicKeyRetrieval: true
+        useSSL: false
